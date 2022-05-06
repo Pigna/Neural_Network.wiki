@@ -1,6 +1,3 @@
-Welcome to the Neural_Network wiki!
-# Neural Network
-
 ## Structure
 
 The neural network will look as following:
