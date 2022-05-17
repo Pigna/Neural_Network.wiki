@@ -6,3 +6,8 @@ To make the world 3D, the ship will need 3D rotation, to I changed the rotation 
 
 `transform.Rotate(new Vector3(x, y, z) * Time.deltaTime, Space.World);`
 
+After talking with the Machine learning & Neural Network teacher Coen Crombach, I got a couple of new idea's that I might be able to implement in the project.
+
+To determine what 'Ship' has the highest fitness only the latest value of distance to the object is used. This can be improved by adding more ways to determine the fitness. For example, by giving a score for the closet distance to the target the ship has been or facing direction to the target.
+
+Besides determining the fitness, mutating and respawning the ship can have some improvements too. For instance, spawning in the same ship without mutations or combining the stats of the best % of fittests and checking how it will effect the end result.
