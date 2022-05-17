@@ -1,4 +1,4 @@
-## 05/05/2022 More input - Rotation
+## 05/05/2022 - More input > Rotation
 
 2D Rotation using input 'Speed' to determine the direction and speed.
 
