@@ -15,3 +15,9 @@ After talking with the Machine learning & Neural Network teacher Coen Crombach, 
 To determine what 'Ship' has the highest fitness only the latest value of distance to the object is used. This can be improved by adding more ways to determine the fitness. For example, by giving a score for the closet distance to the target the ship has been or facing direction to the target.
 
 Besides determining the fitness, mutating and respawning the ship can have some improvements too. For instance, spawning in the same ship without mutations or combining the stats of the best % of fittests and checking how it will effect the end result.
+
+## A fair trial
+
+After thinking about it some more, I have decided to change the way test is started. Right now the ships all spawn on a random point and need to go to the same target. As a result this can make some ships spawn closer to the target or already face the target. This gives them a advantage over the other ships that are not so fortunate.
+
+For this reason I have devided to make all ships spawn on the same point and make the target location spawn on random coordinates. This way all the ships have the same distance to the target and makes it easier to measure the fitness.
