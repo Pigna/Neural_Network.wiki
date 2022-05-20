@@ -1,4 +1,5 @@
-## 05/05/2022 - More input > Rotation
+## More input > Rotation
+_05/05/2022_
 
 2D Rotation using input 'Speed' to determine the direction and speed.
 
@@ -8,7 +9,8 @@ To make the world 3D, the ship will need 3D rotation, to I changed the rotation 
 
 `transform.Rotate(new Vector3(x, y, z) * Time.deltaTime, Space.World);`
 
-## 13/05/2022 - Fitness test
+## Fitness test
+_13/05/2022_
 
 After talking with the Machine learning & Neural Network teacher Coen Crombach, I got a couple of new idea's that I might be able to implement in the project.
 
@@ -17,6 +19,7 @@ To determine what 'Ship' has the highest fitness only the latest value of distan
 Besides determining the fitness, mutating and respawning the ship can have some improvements too. For instance, spawning in the same ship without mutations or combining the stats of the best % of fittests and checking how it will effect the end result.
 
 ## A fair trial
+_20/05/2022_
 
 After thinking about it some more, I have decided to change the way test is started. Right now the ships all spawn on a random point and need to go to the same target. As a result this can make some ships spawn closer to the target or already face the target. This gives them a advantage over the other ships that are not so fortunate.
 
