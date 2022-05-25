@@ -24,3 +24,10 @@ _20/05/2022_
 After thinking about it some more, I have decided to change the way test is started. Right now the ships all spawn on a random point and need to go to the same target. As a result this can make some ships spawn closer to the target or already face the target. This gives them a advantage over the other ships that are not so fortunate.
 
 For this reason I have devided to make all ships spawn on the same point and make the target location spawn on random coordinates. This way all the ships have the same distance to the target and makes it easier to measure the fitness.
+
+## Stats
+_26/05/2022_
+
+I want to be able to see how the ships are doing, I will be doing this by updating the color of the ship depending on the distance to their target or score. I will be using a piece of code I have seen [Brackeys](https://www.youtube.com/c/Brackeys) use in his [MESH COLOR in Unity - Terrain Generation] video.
+
+Furthermore I want to be able to see the neuralnetwork in work, for this I need a GUI that will open up when the ship is clicked.
