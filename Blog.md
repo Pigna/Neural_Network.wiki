@@ -28,6 +28,6 @@ For this reason I have devided to make all ships spawn on the same point and mak
 ## Stats
 _26/05/2022_
 
-I want to be able to see how the ships are doing, I will be doing this by updating the color of the ship depending on the distance to their target or score. I will be using a piece of code I have seen [Brackeys](https://www.youtube.com/c/Brackeys) use in his [MESH COLOR in Unity - Terrain Generation] video.
+I want to be able to see how the ships are doing, I will be doing this by updating the color of the ship depending on the distance to their target or score. I will be using a piece of code I have seen [Brackeys](https://www.youtube.com/c/Brackeys) use in his [MESH COLOR in Unity - Terrain Generation] video, where he uses a gradient for the colors and uses a Mathf Inverselerp formula to give his terrain color depending on the hight of the terrain.
 
 Furthermore I want to be able to see the neuralnetwork in work, for this I need a GUI that will open up when the ship is clicked.
