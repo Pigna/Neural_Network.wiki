@@ -31,3 +31,8 @@ _26/05/2022_
 I want to be able to see how the ships are doing, I will be doing this by updating the color of the ship depending on the distance to their target or score. I will be using a piece of code I have seen [Brackeys](https://www.youtube.com/c/Brackeys) use in his [MESH COLOR in Unity - Terrain Generation] video, where he uses a gradient for the colors and uses a Mathf Inverselerp formula to give his terrain color depending on the hight of the terrain.
 
 Furthermore I want to be able to see the neuralnetwork in work, for this I need a GUI that will open up when the ship is clicked.
+
+## More time to learn
+_29/05/2022_
+
+After letting my project run a couple of times, I noticed not much improvement in the overal movement towards the objective. So I removed a bit of code that gave a 'random' location to the **target** every time a ship has colided with it. But instead opted for a button that I can press whenever I want a new location. This way I can let the neural network evolve a bit longer on the same target before moving the target to a new location. 
